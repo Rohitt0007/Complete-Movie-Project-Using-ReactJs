@@ -6,7 +6,7 @@ const GetMovieDetails = async ({params}) => {
 
   try {
     const response = await fetch(
-      `http://www.omdbapi.com/?i=${id}&apikey=e74d2ebd`,
+      `https://www.omdbapi.com/?i=${id}&apikey=e74d2ebd`,
     );
 
     const data = await response.json();
