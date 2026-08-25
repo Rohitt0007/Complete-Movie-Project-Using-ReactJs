@@ -1,5 +1,3 @@
-import React from "react";
-
 const GetMovieDetails = async ({params}) => {
 
   const id = atob(params.movieID)

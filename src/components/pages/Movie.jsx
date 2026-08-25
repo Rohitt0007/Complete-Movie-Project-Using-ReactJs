@@ -2,7 +2,6 @@ import { useEffect, useRef } from "react";
 import { useLoaderData } from "react-router-dom";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-
 import Card from "../UI/Card";
 import Back from "../common/Back";
 
@@ -59,9 +58,9 @@ const Movie = () => {
         <p>DISCOVER YOUR NEXT</p>
         <h1>Movie Collection</h1>
       </div>
-
+      
       <Back />
-
+      
       <ul className="movie-container">
         {movieApi?.Search?.map((item) => (
           <li className="movie-item" key={item.imdbID}>

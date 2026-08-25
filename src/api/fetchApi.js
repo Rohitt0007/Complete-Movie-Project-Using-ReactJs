@@ -1,5 +1,3 @@
-import React from "react";
-
 const fetchApi = async () => {
   try {
     const response = await fetch(

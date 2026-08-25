@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Information We Collect",
+    "description": "We may collect basic information that you provide while using our website, such as your name and email address."
+  },
+  {
+    "id": 2,
+    "title": "How We Use Information",
+    "description": "Your information may be used to improve the experience, communicate with you, and provide the features available on this website."
+  },
+  {
+    "id": 3,
+    "title": "Data Protection",
+    "description": "We take reasonable steps to protect the information provided through our platform and avoid unnecessary data collection."
+  },
+  {
+    "id": 4,
+    "title": "Third Party Services",
+    "description": "Movie information displayed on this website may come from external APIs or services. Their own privacy policies may apply when their services are used."
+  },
+  {
+    "id": 5,
+    "title": "Changes To This Policy",
+    "description": "This privacy policy may be updated from time to time as the website and its features evolve."
+  }
+]
